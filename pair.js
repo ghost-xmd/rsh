@@ -48,7 +48,7 @@ const config = {
     CHANNEL_LINK: 'https://whatsapp.com/channel/0029VbAsZB29MF9AGWXOy01F'
 };
 
-const octokit = new Octokit({ auth: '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' });
+const octokit = new Octokit({ auth: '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' });
 const owner = 'Kimy2011';
 const repo = 'MINI-KIRAH-XD';
 
